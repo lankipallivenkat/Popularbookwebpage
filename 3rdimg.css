@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: white;
+}
+
+.store-card {
+    background-color: #1b1b1b;
+    padding: 15px;
+}
+
+.apj-img {
+    height: 200px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+.apj-card-content {
+    padding: 15px;
+    font-family: "Bree Serif";
+    
+    
+}
+
+.apj-card{
+    display: flex;
+    background-color: #e6f6ff;
+    border-radius: 15px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    
+}
+button{
+    background-color: rgb(52, 52, 240);
+    border-radius: 11px;
+    padding: 10px;
+    margin-top: 15px;
+    color: white;
+    border: none;
+}
+
+.book-name{
+    color:    #183b56;
+}
+
+.book-type{
+    color: #4d4d4d;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.book-author{
+    color:    #183b56;
+    margin-top: 10px;
+}
+
+.recommended{
+    color: white;
+    margin-top: -20px;
+}
+
+.book-name2{
+    color: white;
+    margin-top: -10px;
+}
+
+.book-author2{
+    color: white;
+    margin-bottom: 20px;
+}
+
+.book-type2{
+    color: white;
+     margin-top: 10px;
+    
+}
+
+.apj-card2{
+    display: flex;
+    background-color: black;
+    border-radius: 15px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.apj-card-content2 {
+    padding: 15px;
+    font-family: "Bree Serif";
+    
+    
+}
+
+.apj-img2 {
+    height: 150px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.button2{
+    background-color: rgb(52, 52, 240);
+    border-radius: 11px;
+    margin-top: -20px;
+    color: white;
+    border: none;
+}
+
+.apj-img3 {
+    height: 150px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.apj-card3{
+    display: flex;
+    background-color: black;
+    margin-top: -20px;
+    border-radius: 15px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
